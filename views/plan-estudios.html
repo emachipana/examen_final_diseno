@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce la malla curricular por ciclos, el campo laboral y la plana docente de la Licenciatura en Innovación Social y Políticas Públicas.">
+  <title>Plan de Estudios | Facultad de Ciencias Sociales</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/plan-estudios.css">
+</head>
+<body>
+  <header>
+    <div class="top-institutional-bar">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <span><i class="bi bi-mortarboard-fill me-1" aria-hidden="true"></i>Facultad de Ciencias Sociales — Nuevo Programa Académico</span>
+        <a href="admision.html#formulario-postulacion">Convocatoria de Admisión 2027-I abierta</a>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg site-navbar" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">FCS</span>
+          <span>
+            <span class="brand-text-title d-block">Facultad de Ciencias Sociales</span>
+            <span class="brand-text-sub">Innovación Social y Políticas Públicas</span>
+          </span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir o cerrar menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-1 gap-lg-2 mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="plan-estudios.html" aria-current="page">Plan de Estudios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="admision.html">Admisión y Contacto</a>
+            </li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a class="btn btn-brand-accent w-100 w-lg-auto" href="admision.html#formulario-postulacion">
+                Postula ahora
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <nav class="breadcrumb-bar" aria-label="Ruta de navegación">
+    <div class="container">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="../index.html">Inicio</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Plan de Estudios</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="internal-page-header" aria-labelledby="plan-heading">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-7">
+            <span class="badge bg-warning text-dark fw-bold mb-2">Malla Curricular 2027 • 200 Créditos</span>
+            <h1 id="plan-heading" class="mb-3">Plan de Estudios y Perfil del Egresado</h1>
+            <p class="lead mb-0">
+              Diez ciclos académicos organizados en tres etapas progresivas: fundamentos humanísticos y sociales, especialización en políticas públicas y prácticas preprofesionales con investigación aplicada.
+            </p>
+          </div>
+          <div class="col-12 col-lg-5">
+            <img
+              src="../img/banner-plan-estudios.jpg"
+              alt="Estudiantes trabajando en una biblioteca universitaria con libros de sociología y cuadernos de investigación"
+              class="internal-banner-img"
+              width="640"
+              height="400"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- malla interactiva por etapas -->
+    <section id="ciclos-academicos" class="section-spacing" aria-labelledby="ciclos-heading">
+      <div class="container">
+        <div class="mb-4">
+          <span class="section-eyebrow">Estructura curricular</span>
+          <h2 id="ciclos-heading" class="mb-2">Asignaturas clave por etapa formativa</h2>
+          <p class="text-muted-accessible mb-0">
+            Selecciona una etapa o utiliza el buscador para consultar los cursos y sus resultados de aprendizaje.
+          </p>
+        </div>
+
+        <div class="curriculum-toolbar mb-4">
+          <div class="row g-3 align-items-center">
+            <div class="col-12 col-md-7">
+              <label for="courseSearchInput" class="form-label mb-1">Filtrar asignaturas en la etapa activa</label>
+              <div class="input-group">
+                <span class="input-group-text bg-white" aria-hidden="true">
+                  <i class="bi bi-search"></i>
+                </span>
+                <input
+                  type="search"
+                  id="courseSearchInput"
+                  class="form-control"
+                  placeholder="Ejemplo: Estadística, Derechos, Gestión o Territorial..."
+                  aria-describedby="courseFilterStatus"
+                >
+                <button type="button" id="courseSearchClear" class="btn btn-outline-secondary d-none">
+                  Limpiar
+                </button>
+              </div>
+            </div>
+            <div class="col-12 col-md-5">
+              <p id="courseFilterStatus" class="small text-muted-accessible mb-0 mt-md-4" aria-live="polite">
+                Mostrando las asignaturas de esta etapa.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <ul class="nav nav-pills curriculum-tabs flex-column flex-md-row gap-2 mb-4" id="curriculumTabs" role="tablist">
+          <li class="nav-item flex-fill" role="presentation">
+            <button class="nav-link active w-100" id="tab-inicial" data-bs-toggle="tab" data-bs-target="#pane-inicial" type="button" role="tab" aria-controls="pane-inicial" aria-selected="true">
+              1. Formación General (Ciclos I–III)
+            </button>
+          </li>
+          <li class="nav-item flex-fill" role="presentation">
+            <button class="nav-link w-100" id="tab-especialidad" data-bs-toggle="tab" data-bs-target="#pane-especialidad" type="button" role="tab" aria-controls="pane-especialidad" aria-selected="false">
+              2. Especialización Social (Ciclos IV–VII)
+            </button>
+          </li>
+          <li class="nav-item flex-fill" role="presentation">
+            <button class="nav-link w-100" id="tab-practicas" data-bs-toggle="tab" data-bs-target="#pane-practicas" type="button" role="tab" aria-controls="pane-practicas" aria-selected="false">
+              3. Investigación y Prácticas (Ciclos VIII–X)
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content" id="curriculumTabContent">
+          <div class="tab-pane fade show active" id="pane-inicial" role="tabpanel" aria-labelledby="tab-inicial" tabindex="0">
+            <div class="accordion curriculum-accordion" id="accordionInicial">
+              <div class="accordion-item curriculum-course-item" data-course-title="Teoría Sociológica Contemporánea" data-course-area="Fundamentos Sociales">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#curso1" aria-expanded="true" aria-controls="curso1">
+                    <span>Teoría Sociológica Contemporánea</span>
+                    <span class="course-badge ms-auto">Ciclo I • 4 créditos</span>
+                  </button>
+                </h3>
+                <div id="curso1" class="accordion-collapse collapse show" data-bs-parent="#accordionInicial">
+                  <div class="accordion-body">
+                    <p class="mb-2">Analiza las principales corrientes sociológicas actuales para interpretar fenómenos de desigualdad, cohesión y cambio cultural en América Latina.</p>
+                    <span class="course-badge course-badge--accent">Área: Fundamentos Sociales</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item curriculum-course-item" data-course-title="Estadística Social y Análisis de Datos" data-course-area="Análisis y Datos">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#curso2" aria-expanded="false" aria-controls="curso2">
+                    <span>Estadística Social y Análisis de Datos</span>
+                    <span class="course-badge ms-auto">Ciclo II • 4 créditos</span>
+                  </button>
+                </h3>
+                <div id="curso2" class="accordion-collapse collapse" data-bs-parent="#accordionInicial">
+                  <div class="accordion-body">
+                    <p class="mb-2">Introduce herramientas de estadística descriptiva, encuestas poblacionales y lectura crítica de indicadores de desarrollo humano.</p>
+                    <span class="course-badge course-badge--accent">Área: Análisis Territorial y Datos</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item curriculum-course-item" data-course-title="Derechos Humanos, Ciudadanía e Inclusión" data-course-area="Políticas y Ética">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#curso3" aria-expanded="false" aria-controls="curso3">
+                    <span>Derechos Humanos, Ciudadanía e Inclusión</span>
+                    <span class="course-badge ms-auto">Ciclo III • 3 créditos</span>
+                  </button>
+                </h3>
+                <div id="curso3" class="accordion-collapse collapse" data-bs-parent="#accordionInicial">
+                  <div class="accordion-body">
+                    <p class="mb-2">Estudia el marco normativo internacional y nacional de derechos sociales, accesibilidad universal y enfoque intercultural.</p>
+                    <span class="course-badge course-badge--accent">Área: Políticas Públicas y Ética</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="pane-especialidad" role="tabpanel" aria-labelledby="tab-especialidad" tabindex="0">
+            <div class="accordion curriculum-accordion" id="accordionEspecialidad">
+              <div class="accordion-item curriculum-course-item" data-course-title="Diseño y Evaluación de Políticas Públicas" data-course-area="Políticas Públicas">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#curso4" aria-expanded="true" aria-controls="curso4">
+                    <span>Diseño y Evaluación de Políticas Públicas</span>
+                    <span class="course-badge ms-auto">Ciclo IV • 4 créditos</span>
+                  </button>
+                </h3>
+                <div id="curso4" class="accordion-collapse collapse show" data-bs-parent="#accordionEspecialidad">
+                  <div class="accordion-body">
+                    <p class="mb-2">Metodología del ciclo de política pública: diagnóstico de problemas, diseño de alternativas, presupuesto por resultados y evaluación de impacto.</p>
+                    <span class="course-badge course-badge--accent">Área: Políticas Públicas y Gobernanza</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item curriculum-course-item" data-course-title="Sistemas de Información Geográfica Territorial" data-course-area="Análisis Territorial">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#curso5" aria-expanded="false" aria-controls="curso5">
+                    <span>Sistemas de Información Geográfica Territorial</span>
+                    <span class="course-badge ms-auto">Ciclo V • 4 créditos</span>
+                  </button>
+                </h3>
+                <div id="curso5" class="accordion-collapse collapse" data-bs-parent="#accordionEspecialidad">
+                  <div class="accordion-body">
+                    <p class="mb-2">Uso de cartografía digital y datos censales para mapear brechas de infraestructura, vulnerabilidad climática y acceso a servicios.</p>
+                    <span class="course-badge course-badge--accent">Área: Análisis Territorial y Datos</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item curriculum-course-item" data-course-title="Gestión Participativa y Resolución de Conflictos" data-course-area="Proyectos Comunitarios">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#curso6" aria-expanded="false" aria-controls="curso6">
+                    <span>Gestión Participativa y Resolución de Conflictos</span>
+                    <span class="course-badge ms-auto">Ciclo VII • 4 créditos</span>
+                  </button>
+                </h3>
+                <div id="curso6" class="accordion-collapse collapse" data-bs-parent="#accordionEspecialidad">
+                  <div class="accordion-body">
+                    <p class="mb-2">Técnicas de mediación socioambiental, mesas de diálogo multiactor y cocreación de acuerdos territoriales sostenibles.</p>
+                    <span class="course-badge course-badge--accent">Área: Gestión de Proyectos Comunitarios</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="pane-practicas" role="tabpanel" aria-labelledby="tab-practicas" tabindex="0">
+            <div class="accordion curriculum-accordion" id="accordionPracticas">
+              <div class="accordion-item curriculum-course-item" data-course-title="Laboratorio de Innovación Pública y Digital" data-course-area="Innovación Pública">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#curso7" aria-expanded="true" aria-controls="curso7">
+                    <span>Laboratorio de Innovación Pública y Digital</span>
+                    <span class="course-badge ms-auto">Ciclo VIII • 5 créditos</span>
+                  </button>
+                </h3>
+                <div id="curso7" class="accordion-collapse collapse show" data-bs-parent="#accordionPracticas">
+                  <div class="accordion-body">
+                    <p class="mb-2">Prototipado de servicios ciudadanos accesibles junto a gobiernos municipales y organizaciones sociales aliadas.</p>
+                    <span class="course-badge course-badge--accent">Área: Políticas Públicas y Gobernanza</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item curriculum-course-item" data-course-title="Prácticas Preprofesionales en Campo" data-course-area="Experiencia Práctica">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#curso8" aria-expanded="false" aria-controls="curso8">
+                    <span>Prácticas Preprofesionales en Campo</span>
+                    <span class="course-badge ms-auto">Ciclo IX • 6 créditos</span>
+                  </button>
+                </h3>
+                <div id="curso8" class="accordion-collapse collapse" data-bs-parent="#accordionPracticas">
+                  <div class="accordion-body">
+                    <p class="mb-2">Inserción supervisada en ministerios, ONG, organismos de cooperación o áreas de sostenibilidad corporativa.</p>
+                    <span class="course-badge course-badge--accent">Área: Gestión de Proyectos Comunitarios</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item curriculum-course-item" data-course-title="Seminario de Tesis y Proyecto de Impacto" data-course-area="Investigación">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#curso9" aria-expanded="false" aria-controls="curso9">
+                    <span>Seminario de Tesis y Proyecto de Impacto</span>
+                    <span class="course-badge ms-auto">Ciclo X • 6 créditos</span>
+                  </button>
+                </h3>
+                <div id="curso9" class="accordion-collapse collapse" data-bs-parent="#accordionPracticas">
+                  <div class="accordion-body">
+                    <p class="mb-2">Elaboración y sustentación de la investigación aplicada o propuesta de intervención pública para obtener la licenciatura.</p>
+                    <span class="course-badge course-badge--accent">Área: Investigación Aplicada</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="campo-laboral" class="section-spacing bg-surface-alt" aria-labelledby="career-heading">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-5">
+            <span class="section-eyebrow">Proyección profesional</span>
+            <h2 id="career-heading" class="mb-3">¿Dónde podrás desempeñarte?</h2>
+            <p class="text-muted-accessible mb-4">
+              Nuestros egresados lideran equipos técnicos, diagnósticos sociales y programas de desarrollo en instituciones públicas, privadas y comunitarias.
+            </p>
+            <img
+              src="../img/campo-laboral.jpg"
+              alt="Profesionales de ciencias sociales presentando indicadores de impacto comunitario ante un equipo directivo"
+              class="career-media-img"
+              width="600"
+              height="375"
+            >
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <div class="row g-3">
+              <div class="col-12 col-sm-6">
+                <article class="career-item-card">
+                  <h3 class="h5 mb-2">Sector Público y Gobiernos Locales</h3>
+                  <p class="small text-muted-accessible mb-0">
+                    Analista de políticas sociales, gestor de presupuesto participativo y coordinador de desarrollo territorial.
+                  </p>
+                </article>
+              </div>
+              <div class="col-12 col-sm-6">
+                <article class="career-item-card">
+                  <h3 class="h5 mb-2">ONG y Cooperación Internacional</h3>
+                  <p class="small text-muted-accessible mb-0">
+                    Especialista en diseño, monitoreo y evaluación de proyectos humanitarios, educativos y ambientales.
+                  </p>
+                </article>
+              </div>
+              <div class="col-12 col-sm-6">
+                <article class="career-item-card">
+                  <h3 class="h5 mb-2">Consultoría e Investigación Social</h3>
+                  <p class="small text-muted-accessible mb-0">
+                    Investigador de estudios cualitativos, opinión pública, análisis demográfico y evaluación de impacto.
+                  </p>
+                </article>
+              </div>
+              <div class="col-12 col-sm-6">
+                <article class="career-item-card">
+                  <h3 class="h5 mb-2">Sostenibilidad y Gestión Social</h3>
+                  <p class="small text-muted-accessible mb-0">
+                    Líder de relacionamiento comunitario y programas de responsabilidad social empresarial con enfoque ético.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-spacing" aria-labelledby="faculty-heading">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 40rem;">
+          <span class="section-eyebrow">Mentoría académica</span>
+          <h2 id="faculty-heading" class="mb-2">Plana docente con experiencia en campo</h2>
+          <p class="text-muted-accessible mb-0">
+            Investigadores y gestores activos que acompañan tu proceso desde el primer ciclo.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <article class="card card-clean h-100">
+              <img
+                src="../img/docente-1.jpg"
+                class="faculty-photo"
+                alt="Retrato del Dr. Javier Paredes, especialista en políticas públicas urbanas"
+                width="480"
+                height="360"
+              >
+              <div class="card-body p-4">
+                <span class="faculty-role d-block mb-1">Políticas Públicas Urbanas</span>
+                <h3 class="h5 card-title">Dr. Javier Paredes Huamán</h3>
+                <p class="card-text small text-muted-accessible mb-0">
+                  Doctor en Ciencias Políticas. Exasesor en planificación territorial y gobierno abierto municipal.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <article class="card card-clean h-100">
+              <img
+                src="../img/docente-2.jpg"
+                class="faculty-photo"
+                alt="Retrato de la Mg. Lucía Benítez, investigadora en metodologías participativas e inclusión"
+                width="480"
+                height="360"
+              >
+              <div class="card-body p-4">
+                <span class="faculty-role d-block mb-1">Inclusión y Participación</span>
+                <h3 class="h5 card-title">Mg. Lucía Benítez Quispe</h3>
+                <p class="card-text small text-muted-accessible mb-0">
+                  Magíster en Antropología Aplicada. Investigadora en accesibilidad comunitaria y derechos culturales.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <article class="card card-clean h-100">
+              <img
+                src="../img/docente-3.jpg"
+                class="faculty-photo"
+                alt="Retrato del Mg. Diego Villalobos, docente de ciencia de datos sociales y cartografía"
+                width="480"
+                height="360"
+              >
+              <div class="card-body p-4">
+                <span class="faculty-role d-block mb-1">Datos Sociales y SIG</span>
+                <h3 class="h5 card-title">Mg. Diego Villalobos Arce</h3>
+                <p class="card-text small text-muted-accessible mb-0">
+                  Especialista en estadística demográfica y sistemas de información geográfica para evaluación social.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="admision.html#formulario-postulacion" class="btn btn-brand-accent btn-lg">
+            Postular o solicitar malla completa en PDF
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-lg-5">
+          <h2>Facultad de Ciencias Sociales</h2>
+          <p class="mb-3">
+            Promovemos una formación universitaria inclusiva, crítica y orientada al bienestar colectivo mediante la investigación aplicada y la innovación pública.
+          </p>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h3>Navegación</h3>
+          <ul class="list-unstyled d-grid gap-2 mb-0">
+            <li><a href="../index.html">Inicio del programa</a></li>
+            <li><a href="plan-estudios.html">Plan de Estudios</a></li>
+            <li><a href="admision.html">Admisión y Cronograma</a></li>
+            <li><a href="admision.html#formulario-postulacion">Solicitar Información</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <h3>Contacto Directo</h3>
+          <ul class="list-unstyled d-grid gap-2 mb-0">
+            <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Av. Universitaria 1840, Pabellón de Sociales</li>
+            <li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:sociales@universidad.edu.pe">sociales@universidad.edu.pe</a></li>
+            <li><i class="bi bi-telephone me-2" aria-hidden="true"></i><a href="tel:+51014802100">(01) 480-2100 anexo 312</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider my-4">
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small">
+        <p class="mb-0">&copy; 2027 Facultad de Ciencias Sociales. Todos los derechos reservados.</p>
+        <p class="mb-0">Programa de Innovación Social y Políticas Públicas</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="btnBackToTop" class="btn-back-to-top" aria-label="Volver al inicio de la página">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/plan-estudios.js"></script>
+</body>
+</html>
